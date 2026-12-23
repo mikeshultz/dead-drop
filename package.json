@@ -1,18 +1,15 @@
 {
     "name": "dead-drop",
     "version": "1.1.1",
-    "scripts":
-    {
+    "scripts": {
         "build": "webpack-cli build",
         "test": "jest"
     },
-    "dependencies":
-    {
+    "dependencies": {
         "jshashes": "^1.0.8",
         "svelte": "^5.55.7"
     },
-    "devDependencies":
-    {
+    "devDependencies": {
         "@tsconfig/svelte": "^5.0.6",
         "@types/jest": "^29.5.11",
         "@types/web": "^0.0.326",
@@ -36,37 +33,29 @@
         "webpack": "^5.88.2",
         "webpack-cli": "^5.1.4"
     },
-    "eslintConfig":
-    {
-        "env":
-        {
+    "eslintConfig": {
+        "env": {
             "browser": true,
             "es2021": true
         },
         "extends": "standard-with-typescript",
-        "parserOptions":
-        {
+        "parserOptions": {
             "ecmaVersion": "latest",
             "sourceType": "module"
         },
-        "rules":
-        {}
+        "rules": {}
     },
-    "prettier":
-    {
+    "prettier": {
         "trailingComma": "es5",
         "tabWidth": 2,
         "semi": false,
-        "plugins":
-        [
+        "plugins": [
             "prettier-plugin-svelte"
         ],
-        "overrides":
-        [
+        "overrides": [
             {
                 "files": "*.svelte",
-                "options":
-                {
+                "options": {
                     "parser": "svelte"
                 }
             }
